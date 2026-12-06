@@ -8,7 +8,7 @@ Report vulnerabilities privately through [IceRoot's security reporting page](htt
 
 Include the affected repository, the version or commit, the potential impact, and a working reproduction on your own local network or private devnet: a test, a script or exact steps. Do not include private keys, recovery phrases, signing credentials, or personal information. Keep exploit details out of public issues and pull requests.
 
-An email address for reports will be added here once its inbox is watched every working day. Until then, the GitHub form is the way to report.
+You can also report by email to legal@mono-labs.org. This is the only email address published for security reports. The publisher is Mono Labs R&D LLC. Use the GitHub form first. Email is the second channel.
 
 For ordinary bugs with no security effect and for feature requests, use the affected repository's issue tracker. If you are unsure whether a bug has a security effect, report it privately first.
 
