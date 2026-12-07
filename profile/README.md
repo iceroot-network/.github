@@ -10,11 +10,11 @@ Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hy
 
 ### One builder, two networks
 
-Mono Labs R&D LLC builds IceRoot and [Monolythium](https://monolythium.com), led by [Nayiem Willems](https://github.com/NayiemW). IceRoot focuses on asset continuity; Monolythium focuses on programmable applications and execution.
+Mono Labs R&D LLC builds IceRoot and [Monolythium](https://monolythium.com). IceRoot focuses on asset continuity; Monolythium focuses on programmable applications and execution.
 
 LYTH is planned to launch as a native asset on IceRoot, then migrate to Monolythium when its network is ready. It follows the ordinary asset and migration rules available to other projects. ROOT remains IceRoot's distinct token for fees and voting.
 
-Read [About IceRoot](https://docs.iceroot.com/getting-started/about/), [Post-Quantum Cryptography](https://docs.iceroot.com/core/cryptography/), and [why Nayiem is building both networks](https://nayiem.com/why-iceroot-and-monolythium/).
+Read [About IceRoot](https://docs.iceroot.com/getting-started/about/), [Post-Quantum Cryptography](https://docs.iceroot.com/core/cryptography/), and [why Mono Labs is building both networks](https://nayiem.com/why-iceroot-and-monolythium/).
 
 ### Engineering approach
 
