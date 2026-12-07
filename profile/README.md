@@ -2,9 +2,11 @@
 
 ## Build on ice.
 
-IceRoot is a post-quantum asset-continuity network for creating, holding, transferring and migrating native digital assets.
+IceRoot is a post-quantum Layer 1 asset-continuity blockchain for creating, holding, transferring, and migrating native digital assets.
 
-[Website](https://iceroot.com) · [Documentation](https://docs.iceroot.com) · [Explorer](https://scan.iceroot.com) · [Validators](https://validators.iceroot.com)
+Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hybrid X25519 + ML-KEM-768** peer-to-peer transport encryption, **QDPoS** (Quantum Delegated Proof of Stake) consensus, and **Seedbed** fixed-supply native assets without smart contracts.
+
+[Website](https://iceroot.com) · [Documentation](https://docs.iceroot.com) · [Explorer](https://scan.iceroot.com) · [Validators](https://validators.iceroot.com) · [Downloads](https://iceroot.com/downloads)
 
 ### One builder, two networks
 
@@ -12,29 +14,31 @@ Mono Labs R&D LLC builds IceRoot and [Monolythium](https://monolythium.com), led
 
 LYTH is planned to launch as a native asset on IceRoot, then migrate to Monolythium when its network is ready. It follows the ordinary asset and migration rules available to other projects. ROOT remains IceRoot's distinct token for fees and voting.
 
-Read [About IceRoot](https://docs.iceroot.com/getting-started/about/) and [why Nayiem is building both networks](https://nayiem.com/why-iceroot-and-monolythium/).
+Read [About IceRoot](https://docs.iceroot.com/getting-started/about/), [Post-Quantum Cryptography](https://docs.iceroot.com/core/cryptography/), and [why Nayiem is building both networks](https://nayiem.com/why-iceroot-and-monolythium/).
 
 ### Engineering approach
 
 Heartwood, IceRoot's node software, starts from ARK and Solar protocol designs. Development proceeds through a new Rust implementation checked against a pinned Solar reference, followed by IceRoot-specific protocol changes.
 
-### Explore IceRoot
+### Public repositories
 
-| Project | Get started |
-| --- | --- |
-| [Heartwood Core](https://github.com/iceroot-network/heartwood-core) | [Run a node](https://docs.iceroot.com/core/installation/) |
-| [Desktop wallet](https://github.com/iceroot-network/desktop-wallet) | [Desktop guide](https://docs.iceroot.com/wallets/desktop/) |
-| [Browser wallet](https://github.com/iceroot-network/browser-wallet) | [Browser guide](https://docs.iceroot.com/wallets/browser/) |
-| [Mobile wallet](https://github.com/iceroot-network/mobile-wallet) | [Mobile guide](https://docs.iceroot.com/wallets/mobile/) |
-| [Explorer](https://github.com/iceroot-network/explorer) | [Explore the network](https://docs.iceroot.com/network/explorer/) |
-| [Validator portal](https://github.com/iceroot-network/validators) | [Create a proposal](https://docs.iceroot.com/validators/proposal/) |
+| Repository | Description | Documentation |
+| --- | --- | --- |
+| [Heartwood Core](https://github.com/iceroot-network/heartwood-core) | Rust node implementation (development builds; lab devnet) | [Run a node](https://docs.iceroot.com/core/installation/) |
+| [Desktop wallet](https://github.com/iceroot-network/desktop-wallet) | Non-custodial post-quantum desktop wallet with native Rust ML-DSA-65 signing | [Desktop guide](https://docs.iceroot.com/wallets/desktop/) |
+| [Rust SDK](https://github.com/iceroot-network/sdk-rust) | Core Rust SDK: keys, addresses, transactions, signing, and node API client | [SDK reference](https://docs.iceroot.com/developers/sdk/) |
+| [TypeScript SDK](https://github.com/iceroot-network/sdk-typescript) | TypeScript and JavaScript SDK compiled from the Rust core via WebAssembly | [SDK reference](https://docs.iceroot.com/developers/sdk/) |
+| [Go SDK](https://github.com/iceroot-network/sdk-go) | Pure-Go SDK with embedded WebAssembly core | [SDK reference](https://docs.iceroot.com/developers/sdk/) |
+| [Programs](https://github.com/iceroot-network/programs) | Public community programs, bounty records, monthly statements, and payout bindings | [Community programs](https://iceroot.com/community-programs) |
+
+Live web interfaces: [IceRoot Explorer](https://scan.iceroot.com) ([guide](https://docs.iceroot.com/network/explorer/)) · [Validator Portal](https://validators.iceroot.com) ([proposal guide](https://docs.iceroot.com/validators/proposal/)) · [Mobile Wallet Guide](https://docs.iceroot.com/wallets/mobile/)
 
 ### Make something with IceRoot
 
 Start with the [developer guides](https://docs.iceroot.com/developers/overview/), explore the [API reference](https://docs.iceroot.com/developers/rest-api/), or read the [whitepaper](https://docs.iceroot.com/reference/whitepaper/).
 
-[Documentation index — llms.txt](https://docs.iceroot.com/llms.txt)
+[Website llms.txt](https://iceroot.com/llms.txt) · [Documentation index — llms.txt](https://docs.iceroot.com/llms.txt)
 
 Security reports, bug reports and merged contributions can earn provisional ROOT rewards. Read the [bounty rules](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md#bounties), and [report vulnerabilities privately](https://github.com/iceroot-network/.github/security/advisories/new).
 
-[Brand assets and design system](https://github.com/iceroot-network/mediakit) · [Contributing](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md) · [Security](https://github.com/iceroot-network/.github/blob/prod/SECURITY.md)
+[Contributing](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md) · [Security](https://github.com/iceroot-network/.github/blob/prod/SECURITY.md)
