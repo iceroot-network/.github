@@ -6,7 +6,7 @@ IceRoot is a post-quantum Layer 1 asset-continuity blockchain for creating, hold
 
 Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hybrid X25519 + ML-KEM-768** peer-to-peer transport encryption, **QDPoS** (Quantum Delegated Proof of Stake) consensus, and **Seedbed** fixed-supply native assets without smart contracts.
 
-[Website](https://iceroot.com) · [Documentation](https://docs.iceroot.com) · [Explorer](https://scan.iceroot.com) · [Validators](https://validators.iceroot.com) · [Downloads](https://iceroot.com/downloads)
+[Website](https://iceroot.com) · [Documentation](https://docs.iceroot.com) · [Explorer](https://scan.iceroot.com) · [Validators](https://validators.iceroot.com) · [Downloads](https://iceroot.com/downloads) · [Telegram](https://t.me/monolabs_org)
 
 ### One builder, two networks
 
@@ -41,4 +41,4 @@ Start with the [developer guides](https://docs.iceroot.com/developers/overview/)
 
 Security reports, bug reports and merged contributions can earn provisional ROOT rewards. Read the [bounty rules](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md#bounties), and [report vulnerabilities privately](https://github.com/iceroot-network/.github/security/advisories/new).
 
-[Contributing](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md) · [Security](https://github.com/iceroot-network/.github/blob/prod/SECURITY.md)
+[Telegram](https://t.me/monolabs_org) · [Contributing](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md) · [Security](https://github.com/iceroot-network/.github/blob/prod/SECURITY.md)
