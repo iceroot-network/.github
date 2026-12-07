@@ -14,7 +14,7 @@ git switch dev
 git pull --ff-only origin dev
 ```
 
-Keep a change focused. Include the reason for the change, how to exercise it, and the checks you ran. For interface changes, include screenshots at the affected screen sizes and use the [IceRoot design system](https://github.com/iceroot-network/mediakit).
+Keep a change focused. Include the reason for the change, how to exercise it, and the checks you ran. For interface changes, include screenshots at the affected screen sizes and follow the shared IceRoot design system tokens committed in each application repository.
 
 ## Promote a release
 
@@ -30,7 +30,7 @@ Keep `dev` after merging; it is a permanent branch. Never force-push production 
 
 Use **validator** for a network validator. Write product documentation in clear, concrete language. Preserve license notices and compatibility identifiers when using third-party code.
 
-Use the current logo and shared tokens from the [mediakit](https://github.com/iceroot-network/mediakit). Propose shared visual changes there before updating applications.
+Use the current logo and shared design tokens published across [iceroot.com](https://iceroot.com) and the application repositories. Keep visual token changes consistent across applications.
 
 For vulnerabilities, follow the [security policy](SECURITY.md).
 
