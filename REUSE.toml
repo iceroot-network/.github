@@ -1,0 +1,25 @@
+version = 1
+SPDX-PackageName = "IceRoot organisation profile"
+SPDX-PackageSupplier = "Mono Labs R&D LLC <legal@mono-labs.org>"
+SPDX-PackageDownloadLocation = "https://github.com/iceroot-network/.github"
+
+# Default: the text of the organisation repository.
+[[annotations]]
+path = ["**", "*"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Mono Labs R&D LLC"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# The workflow and the check script are code.
+[[annotations]]
+path = [".github/**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Mono Labs R&D LLC"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Brand assets: all rights reserved.
+[[annotations]]
+path = ["banner.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Mono Labs R&D LLC"
+SPDX-License-Identifier = "LicenseRef-MonoLabs-AllRightsReserved"

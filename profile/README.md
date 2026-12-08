@@ -39,6 +39,19 @@ Start with the [developer guides](https://docs.iceroot.com/developers/overview/)
 
 [Website llms.txt](https://iceroot.com/llms.txt) · [Documentation index — llms.txt](https://docs.iceroot.com/llms.txt)
 
-Security reports, bug reports and merged contributions can earn provisional ROOT rewards. Read the [bounty rules](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md#bounties), and [report vulnerabilities privately](https://github.com/iceroot-network/.github/security/advisories/new).
+### Licences
+
+| Material | Licence |
+| --- | --- |
+| Heartwood Core: consensus, validator software, peer-to-peer networking | AGPL-3.0-only |
+| Standalone cryptographic libraries | Apache-2.0 |
+| Rust, TypeScript, Go and Python SDKs | Apache-2.0 |
+| Wallets, block explorer, validators portal | Apache-2.0 |
+| Whitepaper, technical documentation, research publications | CC-BY-4.0 |
+| Logos and branding | All rights reserved |
+
+Each repository states its own licence in its README and in REUSE.toml. See the [trademark policy](https://github.com/iceroot-network/.github/blob/prod/TRADEMARK.md).
+
+Security reports and bug reports can earn provisional ROOT rewards. Merged contributions can too, once the contributor licence agreement is live; outside pull requests are not merged before then. Read the [bounty rules](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md#bounties), and [report vulnerabilities privately](https://github.com/iceroot-network/.github/security/advisories/new).
 
 [Telegram](https://t.me/monolabs_org) · [Contributing](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md) · [Security](https://github.com/iceroot-network/.github/blob/prod/SECURITY.md)
