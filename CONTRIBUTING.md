@@ -2,10 +2,23 @@
 
 Choose a project from the [documentation](https://docs.iceroot.com). Its README describes the prerequisites, local build, and checks.
 
+## Licence of contributions
+
+Outside pull requests are not merged yet. We need a contributor licence
+agreement first, and it is not live. When it is live, you will sign it once
+before your first pull request can be merged. Until then, please do not open
+pull requests with code, text or other files.
+
+Issues are welcome. Please open one for a bug, a question or an idea. Private
+security reports are welcome too. Send them as [SECURITY.md](SECURITY.md)
+describes. Do not put exploit details in a public issue.
+
+Everything in this repository is licensed as the [README](README.md) says.
+
 ## Branches
 
 - **`prod` is the default production branch.** Changes enter it only through a pull request from this repository's `dev` branch.
-- **`dev` is the development branch.** Make changes and run builds and tests locally here. Fork contributions should target `dev`.
+- **`dev` is the development branch.** Make changes and run builds and tests locally here. Once outside pull requests are accepted, fork contributions should target `dev`.
 - Production CI runs after a `dev → prod` pull request is merged. Development pushes and open pull requests do not trigger build or signing jobs.
 
 ```sh
@@ -36,7 +49,7 @@ For vulnerabilities, follow the [security policy](SECURITY.md).
 
 ## Bounties
 
-Merged code, documentation and tests in iceroot-network repositories can earn ROOT, IceRoot's token, from the Developer ecosystem pool. Maintainers review each contribution on GitHub. A bot tracks each item and keeps the public bounty record; it never rates work and never pays. The [programs repository](https://github.com/iceroot-network/programs) holds the program list, the bounty record, the monthly statements and the account bindings.
+Bug reports and security reports can earn ROOT, IceRoot's token. Once the contributor licence agreement is live, merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool too. Maintainers review each contribution on GitHub. A bot tracks each item and keeps the public bounty record; it never rates work and never pays. The [programs repository](https://github.com/iceroot-network/programs) holds the program list, the bounty record, the monthly statements and the account bindings.
 
 | Contribution | Provisional reward (ROOT) |
 | --- | ---: |
@@ -53,7 +66,7 @@ Anyone with a GitHub account, except the IceRoot team. Validators and related pa
 
 ### How rewards are awarded
 
-Open a pull request against the repository's `dev` branch as described above. When it is merged, a maintainer rates it and explains the rating, and the reward is recorded against your numeric GitHub account ID. You may ask for one second review. A contribution split across several pull requests is rated as one.
+Outside pull requests are not merged until the contributor licence agreement is live, so they earn no reward before then. Once it is live, open a pull request against the repository's `dev` branch as described above. When it is merged, a maintainer rates it and explains the rating, and the reward is recorded against your numeric GitHub account ID. You may ask for one second review. A contribution split across several pull requests is rated as one.
 
 A reproducible bug with no security effect, reported in an issue with steps to reproduce and confirmed by a maintainer, earns 250 ROOT from the Security and bug bounty pool. Report anything with a possible security effect privately, as the [security policy](SECURITY.md) describes: a private report first is a condition for any bounty for a vulnerability.
 
