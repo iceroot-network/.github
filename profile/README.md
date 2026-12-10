@@ -24,7 +24,7 @@ Heartwood, IceRoot's node software, starts from ARK and Solar protocol designs. 
 
 | Repository | Description | Documentation |
 | --- | --- | --- |
-| [Heartwood Core](https://github.com/iceroot-network/heartwood-core) | Rust node implementation (development builds; lab devnet) | [Run a node](https://docs.iceroot.com/core/installation/) |
+| [Heartwood Core](https://github.com/iceroot-network/heartwood-core) | Rust node implementation: signed testnet releases and the public devnet | [Run a node](https://docs.iceroot.com/core/installation/) |
 | [Desktop wallet](https://github.com/iceroot-network/desktop-wallet) | Non-custodial post-quantum desktop wallet with native Rust ML-DSA-65 signing | [Desktop guide](https://docs.iceroot.com/wallets/desktop/) |
 | [Rust SDK](https://github.com/iceroot-network/sdk-rust) | Core Rust SDK: keys, addresses, transactions, signing, and node API client | [SDK reference](https://docs.iceroot.com/developers/sdk/) |
 | [TypeScript SDK](https://github.com/iceroot-network/sdk-typescript) | TypeScript and JavaScript SDK compiled from the Rust core via WebAssembly | [SDK reference](https://docs.iceroot.com/developers/sdk/) |
