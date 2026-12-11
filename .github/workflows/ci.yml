@@ -3,6 +3,8 @@ name: Community production checks
 on:
   push:
     branches: [prod]
+  pull_request:
+    branches: [dev, prod]
 
 permissions:
   contents: read
@@ -14,7 +16,7 @@ concurrency:
 
 jobs:
   production-merge:
-    if: github.event.created == false
+    if: github.event_name == 'push' && github.event.created == false
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -34,6 +36,7 @@ jobs:
 
   verify:
     needs: production-merge
+    if: ${{ !cancelled() && (needs.production-merge.result == 'success' || needs.production-merge.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
