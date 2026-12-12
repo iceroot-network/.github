@@ -1,73 +1,41 @@
-# Security
+# IceRoot security policy
 
-This policy covers the repositories of the [iceroot-network](https://github.com/iceroot-network) organization and the software built from them.
+Effective 12 December 2026
 
-## Report a vulnerability
+## Scope
 
-Report vulnerabilities privately through [IceRoot's security reporting page](https://github.com/iceroot-network/.github/security/advisories/new), which uses GitHub private vulnerability reporting. Sign in to GitHub, fill in the form and submit it. Only you and the maintainers can see the report. The form accepts reports about any IceRoot repository, including one that is not public yet.
+This policy covers software maintained by IceRoot, including Heartwood Core, the SDKs, the desktop and mobile wallets, browser extensions and the hosted read-only wallet. It also covers IceRoot-operated services at `iceroot.com`, `docs.iceroot.com`, `scan.iceroot.com` and `validators.iceroot.com`. Get separate permission to test third-party nodes, wallets, exchanges or services.
 
-Include the affected repository, the version or commit, the potential impact, and a working reproduction on your own local network or private devnet: a test, a script or exact steps. Do not include private keys, recovery phrases, signing credentials, or personal information. Keep exploit details out of public issues and pull requests.
+## Report privately
 
-You can also report by email to legal@mono-labs.org. This is the only email address published for security reports. The publisher is Mono Labs R&D LLC. Use the GitHub form first. Email is the second channel.
+Use the [IceRoot organization’s GitHub private reporting form](https://github.com/iceroot-network/.github/security/advisories/new) first. It accepts reports for any IceRoot repository. Email is the second channel. Send reports to [legal@mono-labs.org](mailto:legal@mono-labs.org). Mono Labs R&D LLC publishes this policy.
 
-For ordinary bugs with no security effect and for feature requests, use the affected repository's issue tracker. If you are unsure whether a bug has a security effect, report it privately first.
+Identify the affected component, version or commit and describe the impact. Include the minimum evidence needed to reproduce it safely on a local copy or private devnet. Leave out private keys, recovery phrases, passwords and other people’s personal information. Keep vulnerability details out of public issues, pull requests and contribution records. If you are unsure whether a bug affects security, report it privately first.
 
-## Research rules and safe harbour
+## Research rules and safe harbor
 
-- Test with test accounts on your own local network or a private devnet, and test site code on a local copy.
-- Do not test against mainnet, nodes run by other people, or live websites.
-- The relaunched public testnet, once it runs, is the exception for its validators: it is meant to be attacked and broken, and they are encouraged to crash nodes and look for attack vectors there. Report what you find privately under this policy.
-- Do not access, change or take other people's data, keys or funds. Do not use social engineering, physical attacks, or denial of service against shared services.
-- Stop testing and report once you have a working reproduction.
+Use local copies, private devnets and accounts you control. Keep testing off mainnet, live websites and nodes operated by others. Public testnet validators may test the public testnet under its published rules. Avoid disruption to shared services, social engineering and physical attacks. Leave other people’s accounts, data, keys and funds alone. If you encounter any of them, stop and report privately. Stop testing once you can reproduce the issue.
 
-Good-faith research that follows these rules is authorized, and the IceRoot team will not pursue legal action for it. Breaking these rules, or publishing details before the advisory, forfeits any reward.
+Mono Labs R&D LLC authorizes good-faith research within these rules and will neither pursue legal action nor request a law-enforcement investigation solely for such research. This commitment applies to actions within its control.
 
 ## Response and disclosure
 
-For every private vulnerability report, we will:
+| Step | Timing |
+| --- | --- |
+| Acknowledgment | Within 3 working days of receipt |
+| Severity rating | Within 14 calendar days of receipt |
+| Progress updates | At least every 14 calendar days through resolution |
+| Target for a Critical or High fix | 30 calendar days |
+| Target for a Medium or Low fix | 90 calendar days |
 
-- acknowledge it within 3 working days;
-- give a severity rating within 14 days of the report;
-- send a progress update at least every 14 days until it is resolved.
+We explain the severity rating in writing. You may request one second review. Fix dates are targets.
 
-Our fix targets are 30 days for Critical and High findings and 90 days for Medium and Low findings. These are targets, not promises. Maintainers explain each rating in writing, and you may ask for one second review.
+Give us 90 calendar days from receipt to investigate and address the issue. Keep details private during that period and contact us near the end if the report remains open so we can coordinate disclosure or agree on more time. We publish a GitHub advisory for each fixed report once the fix is live, within 90 days unless a consensus fix is still awaiting activation.
 
-Each fixed report gets a GitHub security advisory, published once the fix is live and no later than 90 days after the report. A consensus flaw is published only after its fix has passed its activation height; until then the fix ships as a security release with its activation height and no details. If that height cannot be reached within 90 days, we may extend the deadline once, by up to 30 days, and state the reason publicly, so the latest publication date is 120 days after the report.
+We disclose consensus vulnerabilities after the fix passes its activation height. Until then, the security release states the activation height and withholds vulnerability details. If the height cannot be reached within 90 days, we may extend publication once by up to 30 calendar days and explain the reason publicly. The latest publication date under that extension is 120 calendar days after receipt.
 
-Keep the details private until the advisory is published; after that you may publish your own write-up. You choose whether the advisory credits you by your GitHub name or not at all.
-
-These promises cover privately reported vulnerabilities. Public disclosure of incidents on a live network is decided case by case.
+After the advisory is published, you may publish your account of the finding. You can choose GitHub attribution or remain anonymous. Disclosure of live-network incidents is handled case by case.
 
 ## Bounties
 
-Security reports and confirmed bug reports can earn ROOT from the Security and bug bounty pool. A private report first is a condition for any bounty for a vulnerability. The [programs repository](https://github.com/iceroot-network/programs) holds the program list, the bounty record, the monthly statements and the account bindings.
-
-| Finding | Provisional reward (ROOT) |
-| --- | ---: |
-| Critical | 50,000 |
-| High | 12,500 |
-| Medium | 2,500 |
-| Low | 500 |
-| Confirmed bug with no security effect | 250 |
-
-The provisional yearly cap for these bounties is 750,000 ROOT. The final table will be set once ROOT has a value on chain. The table is reviewed each quarter; the table in force when a report arrives sets its reward, and a review never reduces a reward already earned.
-
-**Who can earn.** Anyone with a GitHub account, except the IceRoot team. Validators and related parties can earn under the same rules and rates; payouts to related parties are marked, with the relationship stated.
-
-**Rules.**
-
-- The first complete report with a working reproduction qualifies. Duplicates, and findings the team had already recorded, earn nothing.
-- One root cause earns one reward, however many symptoms it has. A reporter who also writes the fix gets the security reward only, with no contribution reward on top.
-- Reports without a working reproduction earn no reward. Repeated low-quality reports can lead to exclusion from the program.
-
-**Scope.** Bounties cover the public iceroot-network repositories, both the default branch and the latest release. A repository joins when it becomes public; the websites and the validator portal join once their code is public, so that research can run on a local copy. These do not qualify:
-
-- flaws in the `solar-core-ref` reference repository that do not also affect Heartwood;
-- flaws in third-party libraries, unless exploitable through IceRoot's use of them (report those upstream first);
-- volumetric denial of service, social engineering and physical attacks;
-- attacks that need a stolen key, a compromised computer or a malicious browser extension;
-- limits that the whitepaper states;
-- scanner output and best-practice suggestions without a demonstrated effect;
-- forks of IceRoot code run by others.
-
-**Payment.** A security reward enters the public record, and becomes payable, only after its advisory is published. Rewards earned before mainnet are recorded against your numeric GitHub account ID and credited in the mainnet genesis once you bind an address; a security reward whose advisory is still unpublished at the genesis cut-off is paid in a monthly run after mainnet instead. See [how rewards are recorded, bound and paid](CONTRIBUTING.md#bounties).
+A report carries no guarantee of payment. The [bounty program](https://docs.iceroot.com/programs/bounties/) defines eligibility and the provisional ROOT reward schedule. A private first report and a working reproduction are required for security rewards. Security rewards become payable after advisory publication and follow the program’s account-binding and payment rules. The [programs repository](https://github.com/iceroot-network/programs) holds the public reward record.
