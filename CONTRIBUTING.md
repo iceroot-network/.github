@@ -2,12 +2,7 @@
 
 Choose a project from the [documentation](https://docs.iceroot.com). Its README describes the prerequisites, local build, and checks.
 
-## Licence of contributions
-
-Outside pull requests are not merged yet. We need a contributor licence
-agreement first, and it is not live. When it is live, you will sign it once
-before your first pull request can be merged. Until then, please do not open
-pull requests with code, text or other files.
+## Issues and security reports
 
 Issues are welcome. Please open one for a bug, a question or an idea. Private
 security reports are welcome too. Send them as [SECURITY.md](SECURITY.md)
@@ -18,7 +13,7 @@ Everything in this repository is licensed as the [README](README.md) says.
 ## Branches
 
 - **`prod` is the default production branch.** Changes enter it only through a pull request from this repository's `dev` branch.
-- **`dev` is the development branch.** Make changes and run builds and tests locally here. Once outside pull requests are accepted, fork contributions should target `dev`.
+- **`dev` is the development branch.** Make changes and run builds and tests locally here. Open pull requests from forks against `dev`.
 - Production CI runs after a `dev → prod` pull request is merged. Development pushes and open pull requests do not trigger build or signing jobs.
 
 ```sh
@@ -47,9 +42,17 @@ Use the current logo and shared design tokens published across [iceroot.com](htt
 
 For vulnerabilities, follow the [security policy](SECURITY.md).
 
+## Contributor License Agreement
+
+Before a pull request from outside the Mono Labs team can be merged, its author signs the [Contributor License Agreement](https://github.com/iceroot-network/.github/blob/prod/CLA.md) once. The CLA check on the pull request tells you how: you comment with one sentence, and your GitHub account name, the time and the pull request are recorded in the repository.
+
+You keep the copyright in your work. The agreement lets Mono Labs R&D LLC use your contribution under the licence the repository has today and, as IceRoot grows, under other terms, including commercial terms, and lets it change the licence of future releases. If you contribute for an employer, a client or a school, read section 8 of the agreement and write to legal@mono-labs.org before you open the pull request: a comment cannot sign for an organisation. A security patch that you send privately under the [security policy](SECURITY.md) is covered by the agreement too. A contribution earns no bounty until the agreement is signed.
+
+The check stores your signature in `signatures/cla.json` on the `cla-signatures` branch of the repository where you sign. The public record includes your GitHub login and numeric ID, your comment and its link, the time, the pull request and the SHA-256 hash of the agreement. The check recognises the same signature across participating IceRoot repositories.
+
 ## Bounties
 
-Bug reports and security reports can earn ROOT, IceRoot's token. Once the contributor licence agreement is live, merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool too. Maintainers review each contribution on GitHub. A bot tracks each item and keeps the public bounty record; it never rates work and never pays. The [programs repository](https://github.com/iceroot-network/programs) holds the program list, the bounty record, the monthly statements and the account bindings.
+Bug reports and security reports can earn ROOT, IceRoot's token. Merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool too. Maintainers review each contribution on GitHub. A bot tracks each item and keeps the public bounty record; it never rates work and never pays. The [programs repository](https://github.com/iceroot-network/programs) holds the program list, the bounty record, the monthly statements and the account bindings.
 
 | Contribution | Provisional reward (ROOT) |
 | --- | ---: |
@@ -62,11 +65,11 @@ The provisional yearly cap is 375,000 ROOT from the Developer ecosystem pool. Th
 
 ### Who can earn
 
-Anyone with a GitHub account, except the IceRoot team. Validators and related parties can earn under the same rules and rates; payouts to related parties are marked, with the relationship stated. A contribution that was paid a bounty carries a "bounty paid" tag on the validator portal, with a link to its record.
+Anyone with a GitHub account who has signed the CLA, except the IceRoot team. Validators and related parties can earn under the same rules and rates; payouts to related parties are marked, with the relationship stated. A contribution that was paid a bounty carries a "bounty paid" tag on the validator portal, with a link to its record.
 
 ### How rewards are awarded
 
-Outside pull requests are not merged until the contributor licence agreement is live, so they earn no reward before then. Once it is live, open a pull request against the repository's `dev` branch as described above. When it is merged, a maintainer rates it and explains the rating, and the reward is recorded against your numeric GitHub account ID. You may ask for one second review. A contribution split across several pull requests is rated as one.
+Open a pull request against the repository's `dev` branch as described above. When it is merged, a maintainer rates it and explains the rating, and the reward is recorded against your numeric GitHub account ID. You may ask for one second review. A contribution split across several pull requests is rated as one.
 
 A reproducible bug with no security effect, reported in an issue with steps to reproduce and confirmed by a maintainer, earns 250 ROOT from the Security and bug bounty pool. Report anything with a possible security effect privately, as the [security policy](SECURITY.md) describes: a private report first is a condition for any bounty for a vulnerability.
 
