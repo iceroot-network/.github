@@ -52,6 +52,6 @@ Start with the [developer guides](https://docs.iceroot.com/developers/overview/)
 
 Each repository states its own licence in its README and in REUSE.toml. See the [trademark policy](https://github.com/iceroot-network/.github/blob/prod/TRADEMARK.md).
 
-Security reports and bug reports can earn provisional ROOT rewards. Merged contributions can too, once the contributor licence agreement is live; outside pull requests are not merged before then. Read the [bounty rules](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md#bounties), and [report vulnerabilities privately](https://github.com/iceroot-network/.github/security/advisories/new).
+Security reports and bug reports can earn provisional ROOT rewards. Merged contributions can earn rewards after you sign the [Contributor License Agreement](https://github.com/iceroot-network/.github/blob/prod/CLA.md). Read the [bounty rules](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md#bounties), and [report vulnerabilities privately](https://github.com/iceroot-network/.github/security/advisories/new).
 
 [Telegram](https://t.me/monolabs_org) · [Contributing](https://github.com/iceroot-network/.github/blob/prod/CONTRIBUTING.md) · [Security](https://github.com/iceroot-network/.github/blob/prod/SECURITY.md)
