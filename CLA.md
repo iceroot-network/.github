@@ -1,7 +1,6 @@
 # IceRoot Contributor License Agreement
 
-> **DRAFT 0.1 (8 December 2026). PENDING REVIEW BY AN INTELLECTUAL-PROPERTY LAWYER.**
-> This text is not in force. Do not publish it, link to it from a live pull request check, or ask anyone to sign it until a lawyer has reviewed it and the owner has approved the final text. Delete this box when that has happened.
+Version 1.0, 13 December 2026.
 
 Thank you for contributing to IceRoot. This agreement lets Mono Labs R&D LLC accept your contribution and keep the freedom to license IceRoot as it grows. **You keep the copyright in your contribution.** You give Mono Labs a broad licence to use it.
 
