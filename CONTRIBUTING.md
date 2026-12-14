@@ -52,7 +52,7 @@ The check stores your signature in `signatures/cla.json` on the `cla-signatures`
 
 ## Bounties
 
-Bug reports and security reports can earn ROOT, IceRoot's token. Merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool too. Maintainers review each contribution on GitHub. A bot tracks each item and keeps the public bounty record; it never rates work and never pays. The [programs repository](https://github.com/iceroot-network/programs) holds the program list, the bounty record, the monthly statements and the account bindings.
+Bug reports and security reports can earn ROOT from the Security and bug bounty pool. Merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool. Maintainers review and rate the work. The [programs repository](https://github.com/iceroot-network/programs) holds the public bounty records, monthly statements and account bindings. Its `Bounty records` workflow is currently disabled.
 
 | Contribution | Provisional reward (ROOT) |
 | --- | ---: |
@@ -61,29 +61,30 @@ Bug reports and security reports can earn ROOT, IceRoot's token. Merged code, do
 | Tier 3: small fix with a test, added tests for existing code, or substantive documentation correction | 250 |
 | Posted bounty: a task whose amount a maintainer states before work starts | Up to 12,500 |
 
-The provisional yearly cap is 375,000 ROOT from the Developer ecosystem pool. The final table will be set once ROOT has a value on chain. The table is reviewed each quarter; the table in force when a pull request arrives sets its reward, and a review never reduces a reward already earned. Typos, links, formatting, dependency bumps and generated files receive credit only.
+Typos, link fixes, formatting, dependency bumps and generated files receive credit only. The final table will be set once ROOT has a value on chain.
+
+Maintainers review the rates quarterly. The table in force when your report or pull request first arrives sets the rate. We use the earliest verified submission time in UTC, including the original private submission for a security report. Issue closure, merge, advisory publication, claims and claim edits cannot change that rate. Posted tasks use the amount offered before work starts. A review never reduces an earned reward.
+
+The Developer ecosystem pool has a provisional yearly cap of 375,000 ROOT. One cap covers the entire pre-mainnet period. Yearly periods start at mainnet genesis. For new rewards collected together, the earliest verified acceptance gets priority within each pool. The item URL breaks ties. Rewards that exceed the remaining cap queue in full for the next period, oldest first, ahead of new rewards.
 
 ### Who can earn
 
-Anyone with a GitHub account who has signed the CLA, except the IceRoot team. Validators and related parties can earn under the same rules and rates; payouts to related parties are marked, with the relationship stated. A contribution that was paid a bounty carries a "bounty paid" tag on the validator portal, with a link to its record.
+You need a GitHub account and a signed [CLA](#contributor-license-agreement) to earn a bounty. IceRoot team members are ineligible. Validators and related parties follow the same rules and rates. If you are a related party, disclose the relationship in your claim for the public record.
 
 ### How rewards are awarded
 
-Open a pull request against the repository's `dev` branch as described above. When it is merged, a maintainer rates it and explains the rating, and the reward is recorded against your numeric GitHub account ID. You may ask for one second review. A contribution split across several pull requests is rated as one.
+Outside pull requests are welcome. Target the repository's `dev` branch and sign the CLA once before your first merge. A maintainer rates the merged work and explains the rating. You may ask for one second review. A contribution split across several pull requests is rated as one.
 
-A reproducible bug with no security effect, reported in an issue with steps to reproduce and confirmed by a maintainer, earns 250 ROOT from the Security and bug bounty pool. Report anything with a possible security effect privately, as the [security policy](SECURITY.md) describes: a private report first is a condition for any bounty for a vulnerability.
+For a bug with no security effect, open an issue with steps to reproduce it. The provisional rate for a confirmed bug is 250 ROOT. Report anything with a possible security effect privately first under the [security policy](SECURITY.md). Wait for advisory publication before making a public claim.
+
+After acceptance, post a [claim comment](https://github.com/iceroot-network/programs/blob/prod/BOT.md#claim-comments) on the closed issue, merged pull request or public tracking issue. A listed maintainer must confirm the claim after its last edit. The reward record uses your numeric GitHub account ID, which stays the same if you rename the account.
 
 ### Before mainnet
 
-ROOT does not exist yet, so rewards are earned and recorded now and paid in the mainnet genesis:
-
-1. Each reward is recorded against your numeric GitHub account ID, which stays the same if you rename the account.
-2. Once testnet accounts are available, link your GitHub account to one testnet account: from that GitHub account, post a message signed with the testnet account's key. A new or changed link takes effect after 7 days.
-3. From the linked testnet account, bind your mainnet address with the same memo transaction that the testnet participation pool uses.
-4. Bound rewards are credited in the mainnet genesis as allocations from the relevant pool, usable from the first block. Security rewards follow the advisory timing in the security policy.
-
-Step-by-step instructions and deadlines are not published yet. What happens to a reward that is still unbound at the binding deadline has not been decided.
+1. From the same GitHub account, post a [signed link to your testnet account](https://github.com/iceroot-network/programs/blob/prod/bindings/README.md) in a separate, unedited comment. New and changed links take effect seven days after posting.
+2. Wait for the mainnet binding instructions and deadline. You will bind your mainnet address from the linked testnet account using the same memo transaction as the testnet participation pool.
+3. Eligible bound rewards become usable at mainnet genesis. If a security advisory is still private at the cutoff, payment moves to a monthly run after publication.
 
 ### After mainnet
 
-Once a month the team pays the approved rewards by hand from each pool's 2-of-3 multisig account, in a batch the bot prepares. An entry must be on the program list before it is paid, and the payment must match it; there is no waiting period after listing. Each payout carries the memo `iceroot:pay:v1 <entry id> <fingerprint>`, where the fingerprint is the 64-character fingerprint of the entry's payment details, and appears on the explorer's Genesis distribution page.
+Once a month the team pays approved rewards manually from each pool's 2-of-3 multisig account. Each payment must match a listed entry. Listing adds no waiting period. Each payout carries the memo `iceroot:pay:v1 <entry id> <fingerprint>`, where the fingerprint is the 64-character fingerprint of the entry's payment details. Find payments in the [monthly statements](https://github.com/iceroot-network/programs/tree/prod/statements). When notifications are enabled, the bot adds the `bounty: paid` label and a link to the record on the source issue or pull request.
