@@ -6,6 +6,10 @@ Effective 12 December 2026
 
 This policy covers software maintained by IceRoot, including Heartwood Core, the SDKs, the desktop and mobile wallets, browser extensions and the hosted read-only wallet. It also covers IceRoot-operated services at `iceroot.com`, `docs.iceroot.com`, `scan.iceroot.com` and `validators.iceroot.com`. Get separate permission to test third-party nodes, wallets, exchanges or services.
 
+### Supported versions
+
+For Heartwood Core, the SDKs and the wallets, we support only the latest release on `prod`. We do not backport security fixes. Older testnet tags retire when a new testnet tag is published. Node operators must upgrade to the latest testnet tag.
+
 ## Report privately
 
 Use the [IceRoot organization’s GitHub private reporting form](https://github.com/iceroot-network/.github/security/advisories/new) first. It accepts reports for any IceRoot repository. Email is the second channel. Send reports to [legal@mono-labs.org](mailto:legal@mono-labs.org). Mono Labs R&D LLC publishes this policy.
