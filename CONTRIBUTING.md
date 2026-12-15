@@ -27,12 +27,18 @@ Keep a change focused. Include the reason for the change, how to exercise it, an
 ## Promote a release
 
 1. Finish and test the change on `dev`.
-2. Open a pull request with base `prod` and head `dev` in the same repository.
-3. Review the diff and merge the pull request. Do not push directly to `prod`.
-4. Confirm the production checks and deployment or release jobs complete.
-5. Merge `origin/prod` back into `dev` to retain the promotion history.
+2. Just before each promotion pull request, fetch and merge `origin/prod` into `dev` with a merge commit (no squash) so `dev` retains the production history. Do not merge during a freeze.
+3. Open a pull request with base `prod` and head `dev` in the same repository.
+4. The maintainer reviews the diff and merges the pull request once all required checks pass on the final commit. Do not push directly to `prod`.
+5. Confirm the production checks and deployment or release jobs complete.
+
+“Reviewed” means the maintainer has checked the diff. The maintainer's merge and the passing required checks on the final commit are the decision record. No separate approval is required until an independent reviewer is named.
 
 Keep `dev` after merging; it is a permanent branch. Never force-push production history. Signing credentials belong in GitHub secrets, never in source files or pull request comments.
+
+## Dependency reviews
+
+See the [maintenance schedule](MAINTENANCE.md) for review dates and responsibilities.
 
 ## Documentation and assets
 
