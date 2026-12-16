@@ -83,6 +83,12 @@ Outside pull requests are welcome. Target the repository's `dev` branch and sign
 
 For a bug with no security effect, open an issue with steps to reproduce it. The provisional rate for a confirmed bug is 250 ROOT. Report anything with a possible security effect privately first under the [security policy](SECURITY.md). Wait for advisory publication before making a public claim.
 
+One root cause earns one reward. Symptoms of one underlying fault count as one report, whether they are filed together or split across issues, advisories or severities. Lists of small documentation corrections count as one contribution per document pass, not per line. A later report of the same root cause, including one by the same reporter at a different severity, is recorded as a duplicate.
+
+State which row of the reward table your report meets and why, including what an attacker needs and what the effect is in a default deployment. Maintainers rate by demonstrated impact, not by the proposed severity or CVSS score.
+
+A confirmed-bug reward needs steps that show the fault on a released build, a local devnet or a test against the current `dev` branch. Reports based on reading code alone are welcome, but they earn a reward only once the fault is reproduced, by you or by the maintainers.
+
 After acceptance, post a [claim comment](https://github.com/iceroot-network/programs/blob/prod/BOT.md#claim-comments) on the closed issue, merged pull request or public tracking issue. A listed maintainer must confirm the claim after its last edit. The reward record uses your numeric GitHub account ID, which stays the same if you rename the account.
 
 ### Before mainnet
