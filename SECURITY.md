@@ -26,9 +26,7 @@ Mono Labs R&D LLC authorizes good-faith research within these rules and will nei
 
 | Step | Timing |
 | --- | --- |
-| Acknowledgment | Within 3 working days of receipt |
-| Severity rating | Within 14 calendar days of receipt |
-| Progress updates | At least every 14 calendar days through resolution |
+| Acknowledgment, severity rating and updates | As soon as we can; response time depends on severity and on how many reports are open |
 | Target for a Critical or High fix | 30 calendar days |
 | Target for a Medium or Low fix | 90 calendar days |
 
