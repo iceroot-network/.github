@@ -52,9 +52,11 @@ For vulnerabilities, follow the [security policy](SECURITY.md).
 
 Before a pull request from outside the Mono Labs team can be merged, its author signs the [Contributor License Agreement](https://github.com/iceroot-network/.github/blob/prod/CLA.md) once. The CLA check on the pull request tells you how: you comment with one sentence, and your GitHub account name, the time and the pull request are recorded in the repository.
 
+If you only report faults and have no pull request, post the same sentence on [this page](https://github.com/iceroot-network/programs/issues/51). It has the same effect.
+
 You keep the copyright in your work. The agreement lets Mono Labs R&D LLC use your contribution under the licence the repository has today and, as IceRoot grows, under other terms, including commercial terms, and lets it change the licence of future releases. If you contribute for an employer, a client or a school, read section 8 of the agreement and write to legal@mono-labs.org before you open the pull request: a comment cannot sign for an organisation. A security patch that you send privately under the [security policy](SECURITY.md) is covered by the agreement too. A contribution earns no bounty until the agreement is signed.
 
-The check stores your signature in `signatures/cla.json` on the `cla-signatures` branch of the repository where you sign. The public record includes your GitHub login and numeric ID, your comment and its link, the time, the pull request and the SHA-256 hash of the agreement. The check recognises the same signature across participating IceRoot repositories.
+The check stores your signature in `signatures/cla.json` on the `cla-signatures` branch of the repository where you sign. The public record includes your GitHub login and numeric ID, your comment and its link, the time, the pull request if there is one and the SHA-256 hash of the agreement. The check recognises the same signature across participating IceRoot repositories.
 
 ## Bounties
 
