@@ -14,6 +14,8 @@ Mono Labs R&D LLC builds IceRoot and [Monolythium](https://monolythium.com). Ice
 
 LYTH is planned to launch as a native asset on IceRoot, then migrate to Monolythium when its network is ready. It follows the ordinary asset and migration rules available to other projects. ROOT remains IceRoot's distinct token for fees and voting.
 
+On mainnet, development and ecosystem funding come from 10% of newly generated block rewards: 5% for the Development Fund and 5% for the Ecosystem Fund. No ICO, no presale, no founder allocation. Read [how IceRoot is funded](https://iceroot.com/funding) and [what both funds pay for](https://docs.iceroot.com/network/funding/).
+
 Read [About IceRoot](https://docs.iceroot.com/getting-started/about/), [Post-Quantum Cryptography](https://docs.iceroot.com/core/cryptography/), and [why Mono Labs is building both networks](https://nayiem.com/why-iceroot-and-monolythium/).
 
 ### Engineering approach
