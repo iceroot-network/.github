@@ -60,7 +60,7 @@ The check stores your signature in `signatures/cla.json` on the `cla-signatures`
 
 ## Bounties
 
-Bug reports and security reports can earn ROOT from the Security and bug bounty pool. Merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool. Maintainers review and rate the work. The [programs repository](https://github.com/iceroot-network/programs) holds the public bounty records, monthly statements and account bindings. Its `Bounty records` workflow is currently disabled.
+Bug reports and security reports can earn ROOT from the Security and bug bounties pool. Merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool. Maintainers review and rate the work. The [programs repository](https://github.com/iceroot-network/programs) holds the public bounty records, monthly statements and account bindings. Its `Bounty records` workflow is currently disabled.
 
 | Contribution | Provisional reward (ROOT) |
 | --- | ---: |
@@ -69,7 +69,7 @@ Bug reports and security reports can earn ROOT from the Security and bug bounty 
 | Tier 3: small fix with a test, added tests for existing code, or substantive documentation correction | 250 |
 | Posted bounty: a task whose amount a maintainer states before work starts | Up to 12,500 |
 
-Typos, link fixes, formatting, dependency bumps and generated files receive credit only. The final table will be set once ROOT has a value on chain.
+Typos, link fixes, formatting, dependency bumps and generated files receive credit only. The final table is not published yet.
 
 Maintainers review the rates quarterly. The table in force when your report or pull request first arrives sets the rate. We use the earliest verified submission time in UTC, including the original private submission for a security report. Issue closure, merge, advisory publication, claims and claim edits cannot change that rate. Posted tasks use the amount offered before work starts. A review never reduces an earned reward.
 
@@ -77,7 +77,7 @@ The Developer ecosystem pool has a provisional yearly cap of 375,000 ROOT. One c
 
 ### Who can earn
 
-You need a GitHub account and a signed [CLA](#contributor-license-agreement) to earn a bounty. IceRoot team members are ineligible. Validators and related parties follow the same rules and rates. If you are a related party, disclose the relationship in your claim for the public record.
+You need a GitHub account and a signed [CLA](#contributor-license-agreement) to earn a bounty. IceRoot team members are ineligible. The same applies to people paid for IceRoot work, holders of pool or fund keys and people who rate bounties. Validators and other related parties follow the same rules and rates. If you are a related party, disclose the relationship in your claim for the public record.
 
 ### How rewards are awarded
 

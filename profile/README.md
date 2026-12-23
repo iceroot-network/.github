@@ -4,7 +4,7 @@
 
 IceRoot is a post-quantum Layer 1 asset-continuity blockchain for creating, holding, transferring, and migrating native digital assets.
 
-Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hybrid X25519 + ML-KEM-768** peer-to-peer transport encryption, **QDPoS** (Quantum Delegated Proof of Stake) consensus, and **Seedbed** fixed-supply native assets without smart contracts.
+Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hybrid X25519 + ML-KEM-768** peer-to-peer transport encryption, **QDPoS** (post-quantum delegated proof of stake) consensus, and **Seedbed** fixed-supply native assets without smart contracts.
 
 [Website](https://iceroot.com) · [Documentation](https://docs.iceroot.com) · [Explorer](https://scan.iceroot.com) · [Validators](https://validators.iceroot.com) · [Downloads](https://iceroot.com/downloads) · [Telegram](https://t.me/monolabs_org)
 
@@ -13,6 +13,8 @@ Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hy
 Mono Labs R&D LLC builds IceRoot and [Monolythium](https://monolythium.com). IceRoot focuses on asset continuity; Monolythium focuses on programmable applications and execution.
 
 LYTH is planned to launch as a native asset on IceRoot, then migrate to Monolythium when its network is ready. It follows the ordinary asset and migration rules available to other projects. ROOT remains IceRoot's distinct token for fees and voting.
+
+On mainnet, development and ecosystem funding come from 10% of newly generated block rewards: 5% for the Development Fund and 5% for the Ecosystem Fund. No ICO, no presale, no founder allocation. Read [how IceRoot is funded](https://iceroot.com/funding) and [what both funds pay for](https://docs.iceroot.com/network/funding/).
 
 Read [About IceRoot](https://docs.iceroot.com/getting-started/about/), [Post-Quantum Cryptography](https://docs.iceroot.com/core/cryptography/), and [why Mono Labs is building both networks](https://nayiem.com/why-iceroot-and-monolythium/).
 
