@@ -4,7 +4,7 @@
 
 IceRoot is a post-quantum Layer 1 asset-continuity blockchain for creating, holding, transferring, and migrating native digital assets.
 
-Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hybrid X25519 + ML-KEM-768** peer-to-peer transport encryption, **QDPoS** (Quantum Delegated Proof of Stake) consensus, and **Seedbed** fixed-supply native assets without smart contracts.
+Its architecture combines **ML-DSA-65 (FIPS 204)** post-quantum signatures, **hybrid X25519 + ML-KEM-768** peer-to-peer transport encryption, **QDPoS** (post-quantum delegated proof of stake) consensus, and **Seedbed** fixed-supply native assets without smart contracts.
 
 [Website](https://iceroot.com) · [Documentation](https://docs.iceroot.com) · [Explorer](https://scan.iceroot.com) · [Validators](https://validators.iceroot.com) · [Downloads](https://iceroot.com/downloads) · [Telegram](https://t.me/monolabs_org)
 
