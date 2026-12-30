@@ -1,52 +1,154 @@
 # Contributing to IceRoot
 
-Choose a project from the [documentation](https://docs.iceroot.com). Its README describes the prerequisites, local build, and checks.
+Thank you for helping. Simple or imperfect English is fine, and questions are welcome: open an issue
+in the repository and ask.
 
-## Issues and security reports
+These rules are for all IceRoot repositories. A repository may have its own `CONTRIBUTING.md` with the
+exact commands. Please read both.
 
-Issues are welcome. Please open one for a bug, a question or an idea. Private
-security reports are welcome too. Send them as [SECURITY.md](SECURITY.md)
-describes. Do not put exploit details in a public issue.
+## One-minute checklist
 
-Everything in this repository is licensed as the [README](README.md) says.
+- [ ] My pull request goes to `dev`, not to `prod`.
+- [ ] It does one thing only, and [every changed line is needed](#change-only-what-you-need).
+- [ ] New things are [in the right place](#put-new-things-in-the-right-place), not just at the end.
+- [ ] It links an issue, or it [does not need one](#when-do-i-need-an-issue).
+- [ ] The title looks like `fix(wallet): show the correct fee` ([types](#titles-and-commit-messages)).
+- [ ] I ran the format and lint commands of the repository, where it has them. They pass.
+- [ ] For code: I added tests, ran them, and wrote the commands and results in the pull request.
+- [ ] I did not delete, skip or weaken a test to make it pass.
+- [ ] I read and understand every line of my change. If an AI tool helped, I say which one.
+- [ ] No secrets, and no security fault is described.
+
+**Found a security fault? Stop.** Do not open an issue or a pull request. Report it privately as
+[SECURITY.md](SECURITY.md) says.
+
+## When do I need an issue?
+
+**No issue needed** for:
+
+- documentation, typos or tests only
+- a small fix: it brings back the documented behaviour, in a few lines, with no change to a format,
+  API or dependency
+
+**Everything else needs an issue**, for example a new feature, a larger fix, or a change of a rule, a
+file or network format, an API, a dependency or a tool. A repository can have an exception; its
+`CONTRIBUTING.md` says so.
+
+1. Open the issue and say what you want to do.
+2. **Wait for a yes before you start to work.** A yes is a maintainer's comment in the issue, for
+   example "Accepted, you can start". A label or a reaction is not a yes.
+3. If nobody answers in 7 days, write one more comment in the issue. Silence is not a yes.
+
+In the pull request, write `Closes #123` or `Refs #123`. Without an issue, explain the fault and add a
+line that starts with `No issue:`, for example `No issue: small fix`. Titles that start with `docs` or
+`test` do not need this line. A `feat`, a `style` or a breaking change (`!`) always needs an issue.
+
+An accepted issue or an open pull request is not a promise to merge, and not a promise of a reward.
+
+## Titles and commit messages
+
+Use `type(scope): short summary` for the pull request title and for every commit. The scope is
+optional. This is also true for merge commits: do not keep the default text. Write, for example,
+`chore: merge dev into my branch`.
+
+| Type | Use it for |
+| --- | --- |
+| `feat` | a new feature |
+| `fix` | a fault that is repaired |
+| `docs` | documentation only |
+| `refactor` | new structure, same behaviour |
+| `test` | tests only |
+| `perf` | faster or smaller |
+| `build` | build system or dependencies |
+| `ci` | automatic checks |
+| `style` | formatting only; only when a maintainer asked for it |
+| `chore` | other upkeep |
+| `revert` | undo an earlier change |
+
+Put `!` before the colon for a breaking change: `feat(api)!: rename the fee field`.
+
+## Format and lint
+
+- Run the commands in the repository's `CONTRIBUTING.md` before you open the pull request.
+- A change that is not formatted is sent back.
+- Run the formatter. If it changes files that you did not work on, leave those changes out.
+
+## Change only what you need
+
+Every changed line must be needed for the purpose of your pull request. We send a pull request back,
+without a review, when it:
+
+- moves code to other lines, wraps lines again or reformats code that it does not need to change
+- removes, shortens or rewrites existing comments, or deletes lines that are commented out
+- renames or moves things on the way
+
+A comment may change only if your change makes it wrong.
+
+## Put new things in the right place
+
+Do not just add new things at the end.
+
+- **Sorted list?** Put the new entry at its sorted place. This is often true for imports, names,
+  settings, word lists and translation files.
+- **Not sorted?** Put it next to the things it belongs to. Do not sort the list on the way.
+- **Functions, tests and headings:** put them beside related ones, in the order the file already has.
+- **Names and titles:** use the style of the file, for example the same words and the same capitals.
+- **Translation files:** add a new text key to every language file, at the same place. If you cannot
+  translate it, use the English text and say so in the pull request.
+
+## Tests
+
+- **A fix** comes with a test that fails without the fix and passes with it.
+- **New behaviour** comes with tests.
+- **You run the tests** and write the commands and results in the pull request. Code that was not tested
+  is not merged. A repository may name extra checks that CI or a maintainer can run for you.
+- **If you cannot run a test**, open a draft pull request and say which test and why. We will help.
+- Never delete, skip, weaken or edit a test only so that your change passes. If a test is wrong,
+  say why.
+- Documentation and comments need no test.
+
+## New dependencies and tools
+
+Open an issue first. Add them only after a maintainer says yes.
+
+## AI tools
+
+You may use them. Say which tool in the pull request and what it did. You are the author: you read and
+understand every line, you ran the change, and you answer the questions about it.
 
 ## Branches
 
-- **`prod` is the default production branch.** Changes enter it only through a pull request from this repository's `dev` branch.
-- **`dev` is the development branch.** Make changes and run builds and tests locally here. Open pull requests from forks against `dev`.
-- Production CI runs after a `dev → prod` pull request is merged. Development pushes and open pull requests do not trigger build or signing jobs.
+Fork the repository on GitHub and clone your fork. Make a work branch from the newest IceRoot `dev`
+(put the repository name in the address):
 
 ```sh
-git fetch origin
-git switch dev
-git pull --ff-only origin dev
+git remote add upstream https://github.com/iceroot-network/REPOSITORY.git
+git fetch upstream
+git switch -c fix/my-change upstream/dev
+# work and commit, then:
+git push -u origin fix/my-change
 ```
 
-Keep a change focused. Include the reason for the change, how to exercise it, and the checks you ran. For interface changes, include screenshots at the affected screen sizes and follow the shared IceRoot design system tokens committed in each application repository.
+Open the pull request from that branch against `dev`. `prod` is the released code; it only receives
+pull requests from `dev`.
 
-## Promote a release
+## Review
 
-1. Finish and test the change on `dev`.
-2. Just before each promotion pull request, fetch and merge `origin/prod` into `dev` with a merge commit (no squash) so `dev` retains the production history. Do not merge during a freeze.
-3. Open a pull request with base `prod` and head `dev` in the same repository.
-4. The maintainer reviews the diff and merges the pull request once all required checks pass on the final commit. Do not push directly to `prod`.
-5. Confirm the production checks and deployment or release jobs complete.
+- Every outside pull request needs the approval of **two maintainers** on the newest commit.
+- If you push a new commit, it is read again.
+- If nobody answers in 7 days, write a comment on the pull request.
+- Say why you make the change and how to try it. For changes to the screen, add screenshots at the
+  affected sizes, and use the shared design tokens of the repository.
 
-“Reviewed” means the maintainer has checked the diff. The maintainer's merge and the passing required checks on the final commit are the decision record. No separate approval is required until an independent reviewer is named.
+## Text and assets
 
-Keep `dev` after merging; it is a permanent branch. Never force-push production history. Signing credentials belong in GitHub secrets, never in source files or pull request comments.
+Write documentation in plain, clear English. Say **validator** for a network validator. Keep licence
+notices and compatibility names of third-party code. Everything in this repository is licensed as the
+[README](README.md) says.
 
-## Dependency reviews
+## Nodes
 
-See the [maintenance schedule](MAINTENANCE.md) for review dates and responsibilities.
-
-## Documentation and assets
-
-Use **validator** for a network validator. Write product documentation in clear, concrete language. Preserve license notices and compatibility identifiers when using third-party code.
-
-Use the current logo and shared design tokens published across [iceroot.com](https://iceroot.com) and the application repositories. Keep visual token changes consistent across applications.
-
-For vulnerabilities, follow the [security policy](SECURITY.md).
+Nodes run on Linux servers. Windows, including WSL 2, is not supported for nodes.
 
 ## Contributor License Agreement
 
@@ -60,45 +162,7 @@ The check stores your signature in `signatures/cla.json` on the `cla-signatures`
 
 ## Bounties
 
-Bug reports and security reports can earn ROOT from the Security and bug bounties pool. Merged code, documentation and tests in iceroot-network repositories can earn ROOT from the Developer ecosystem pool. Maintainers review and rate the work. The [programs repository](https://github.com/iceroot-network/programs) holds the public bounty records, monthly statements and account bindings. Its `Bounty records` workflow is currently disabled.
+Some reports and merged contributions can earn ROOT. The terms, who can earn and how to claim are in
+[BOUNTIES.md](BOUNTIES.md).
 
-| Contribution | Provisional reward (ROOT) |
-| --- | ---: |
-| Tier 1: major feature, subsystem, tool or test suite, or a large refactor that keeps every test passing | 2,500 |
-| Tier 2: bug fix with a test, measured performance improvement, or new guide or reference page | 1,000 |
-| Tier 3: small fix with a test, added tests for existing code, or substantive documentation correction | 250 |
-| Posted bounty: a task whose amount a maintainer states before work starts | Up to 12,500 |
-
-Typos, link fixes, formatting, dependency bumps and generated files receive credit only. The final table is not published yet.
-
-Maintainers review the rates quarterly. The table in force when your report or pull request first arrives sets the rate. We use the earliest verified submission time in UTC, including the original private submission for a security report. Issue closure, merge, advisory publication, claims and claim edits cannot change that rate. Posted tasks use the amount offered before work starts. A review never reduces an earned reward.
-
-The Developer ecosystem pool has a provisional yearly cap of 375,000 ROOT. One cap covers the entire pre-mainnet period. Yearly periods start at mainnet genesis. For new rewards collected together, the earliest verified acceptance gets priority within each pool. The item URL breaks ties. Rewards that exceed the remaining cap queue in full for the next period, oldest first, ahead of new rewards.
-
-### Who can earn
-
-You need a GitHub account and a signed [CLA](#contributor-license-agreement) to earn a bounty. IceRoot team members are ineligible. The same applies to people paid for IceRoot work, holders of pool or fund keys and people who rate bounties. Validators and other related parties follow the same rules and rates. If you are a related party, disclose the relationship in your claim for the public record.
-
-### How rewards are awarded
-
-Outside pull requests are welcome. Target the repository's `dev` branch and sign the CLA once before your first merge. A maintainer rates the merged work and explains the rating. You may ask for one second review. A contribution split across several pull requests is rated as one.
-
-For a bug with no security effect, open an issue with steps to reproduce it. The provisional rate for a confirmed bug is 250 ROOT. Report anything with a possible security effect privately first under the [security policy](SECURITY.md). Wait for advisory publication before making a public claim.
-
-One root cause earns one reward. Symptoms of one underlying fault count as one report, whether they are filed together or split across issues, advisories or severities. Lists of small documentation corrections count as one contribution per document pass, not per line. A later report of the same root cause, including one by the same reporter at a different severity, is recorded as a duplicate.
-
-State which row of the reward table your report meets and why, including what an attacker needs and what the effect is in a default deployment. Maintainers rate by demonstrated impact, not by the proposed severity or CVSS score.
-
-A confirmed-bug reward needs steps that show the fault on a released build, a local devnet or a test against the current `dev` branch. Reports based on reading code alone are welcome, but they earn a reward only once the fault is reproduced, by you or by the maintainers.
-
-After acceptance, post a [claim comment](https://github.com/iceroot-network/programs/blob/prod/BOT.md#claim-comments) on the closed issue, merged pull request or public tracking issue. A listed maintainer must confirm the claim after its last edit. The reward record uses your numeric GitHub account ID, which stays the same if you rename the account.
-
-### Before mainnet
-
-1. From the same GitHub account, post a [signed link to your testnet account](https://github.com/iceroot-network/programs/blob/prod/bindings/README.md) in a separate, unedited comment. New and changed links take effect seven days after posting.
-2. Wait for the mainnet binding instructions and deadline. You will bind your mainnet address from the linked testnet account using the same memo transaction as the testnet participation pool.
-3. Eligible bound rewards become usable at mainnet genesis. If a security advisory is still private at the cutoff, payment moves to a monthly run after publication.
-
-### After mainnet
-
-Once a month the team pays approved rewards manually from each pool's 2-of-3 multisig account. Each payment must match a listed entry. Listing adds no waiting period. Each payout carries the memo `iceroot:pay:v1 <entry id> <fingerprint>`, where the fingerprint is the 64-character fingerprint of the entry's payment details. Find payments in the [monthly statements](https://github.com/iceroot-network/programs/tree/prod/statements). When notifications are enabled, the bot adds the `bounty: paid` label and a link to the record on the source issue or pull request.
+Maintainers: release and repository steps are in [MAINTENANCE.md](MAINTENANCE.md).
